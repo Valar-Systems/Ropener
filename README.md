@@ -29,7 +29,7 @@ There is a carriage attached to the back of each curtain panel. A string runs th
 
 At the heart of the device is our custom PCB which uses an ESP32 and Trinamic TMC2209 stepper driver. The motor is dead silent.
 
-The latest **v1.4** hardware revision redesigns the arms and arm connector: the connector now has two printed tubes that pass through new pivot holes in the arms. It builds on earlier revisions that boosted the pull strength from 11 lb to **15 lb** with a smaller-diameter MK8 drive gear, moved to a single larger bearing per arm (fewer parts), and switched to pre-cut PTFE tubes. See the [hardware notes](hardware/README.md) for details.
+The latest **v1.4** hardware revision redesigns the arms and arm connector (the connector now has two printed tubes that pass through new pivot holes in the arms), adds a spring-loaded arm clamp, and switches the arm screws to 2 mm hex. It builds on earlier revisions that boosted the pull strength from 11 lb to **15 lb** with a smaller-diameter MK8 drive gear, moved to a single larger bearing per arm (fewer parts), and switched to pre-cut PTFE tubes. See the [hardware notes](hardware/README.md) for details.
 
 ## Will it work on your curtains?
 
@@ -53,7 +53,7 @@ We've created a hardware kit that includes everything. If you source the parts i
 
 ## How to 3D print it
 
-The current revision is **v1.1**. Open the print plate at [hardware/plastics/v1.1/platter-all-v1.1.3mf](hardware/plastics/v1.1/platter-all-v1.1.3mf), or print the individual `.step` files in that folder. The earlier [v1.0](hardware/plastics/v1.0) files remain for anyone who already built one.
+The current revision is **v1.4.0**. Open the print plate at [hardware/plastics/v1.4.0/platter-all-v1.4.0.3mf](hardware/plastics/v1.4.0/platter-all-v1.4.0.3mf), or print the individual `.step` files in that folder. Earlier revisions remain in [hardware/plastics](hardware/plastics) for anyone who already built one.
 
 
 ## How to install it

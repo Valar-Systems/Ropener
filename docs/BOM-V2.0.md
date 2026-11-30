@@ -1,6 +1,6 @@
 # BOM V2.0
 
-> Reflects the current **v1.2.1** hardware. Notable changes since v1.0: a smaller-diameter **MK8** drive gear (pull strength 11 lb → 15 lb), **one larger 633ZZ bearing per arm** instead of two small bearings, **pre-cut PTFE tubes** (no razor-cutting), **foam mounting squares** in place of adhesive command strips, and a **24 V 1.5 A** power adapter. Quantities are per unit. Every purchasable part links to the [Valar Systems store](https://valarsystems.com).
+> Reflects the current **v1.4.0** hardware. Notable changes since v1.0: a smaller-diameter **MK8** drive gear (pull strength 11 lb → 15 lb), **one larger 633ZZ bearing per arm** instead of two small bearings, **pre-cut PTFE tubes** (no razor-cutting), **foam mounting squares** in place of adhesive command strips, a **24 V 1.5 A** power adapter, and (v1.4) a **spring-loaded arm clamp** with **2 mm hex** M3 × 35 mm screws. Quantities are per unit. Every purchasable part links to the [Valar Systems store](https://valarsystems.com).
 
 ## Body Assembly
 
@@ -11,7 +11,8 @@
 | 24 V 1.5 A power adapter | 1 | [24 V 1.5 A, 5.5 × 2.1 mm barrel plug](https://valarsystems.com/products/power-adapter). |
 | Extension cable | 1 | [Straight barrel-plug extension](https://valarsystems.com/products/barrel-plug-extension-cable). |
 | M3 × 10 mm screw, self-tapping | 8 | [Thread-forming screw](https://valarsystems.com/products/m3-x-10mm-thread-forming-screw). |
-| M3 × 35 mm screw, button head | 3 | [Arm assembly screws](https://valarsystems.com/products/m3-x-35mm-button-head-screw). |
+| M3 × 35 mm screw, button head, 2 mm hex | 3 | [Arm assembly screws](https://valarsystems.com/products/m3-x-35mm-button-head-screw-hex) — two hold the arms to the motor, one is the arm clamp screw. |
+| Spring | 1 | 0.8 mm wire × 5 mm OD × 15 mm, closed ends — goes on the arm clamp screw — [buy](https://valarsystems.com/products/ropener-spring). |
 | M3 square nut | 3 | [Square nut](https://valarsystems.com/products/m3-square-nut) — arm nuts (2) + clamp nut (1). |
 | M3 × 15 mm screw, button head | 3 | [Arm screws (2) + curtain-pulley screw (1)](https://valarsystems.com/products/m3-x-15mm-button-head-screw). |
 | M3 × 10 mm screw, flat head | 2 | [Flat-head screw](https://valarsystems.com/products/m3-x-10mm-flat-head-screw). |

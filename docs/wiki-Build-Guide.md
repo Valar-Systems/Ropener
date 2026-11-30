@@ -6,12 +6,13 @@
 
 Assembling a Ropener takes about **20 minutes** with three common hand tools — no soldering. It comes together in three stages: the **motor body**, the **curtain-rail carriages**, and **attaching it to your curtains**. Follow whichever guide below suits you — they all cover the same build.
 
-> 🆕 **Current hardware — v1.2.1.** Notable changes since v1.0:
+> 🆕 **Current hardware — v1.4.0.** Notable changes since v1.0:
 > - **Stronger pull (11 lb → 15 lb)** from a smaller-diameter **MK8** drive gear (replaces the MK7).
 > - **One larger 633ZZ bearing (3 × 13 × 5 mm) per arm** instead of two small bearings.
 > - **Pre-cut PTFE tubes** (10 / 40 / 70 mm) — no measuring or razor-cutting.
+> - **Spring-loaded arm clamp** (v1.4) — a spring on the arm clamp screw holds the rope against the drive gear, and the three **M3 × 35 mm screws are now 2 mm hex**.
 >
-> Print from [`hardware/plastics/v1.2.1`](https://github.com/Valar-Systems/Ropener/tree/main/hardware/plastics/v1.2.1). Earlier revisions remain in the repo for anyone who already built one.
+> Print from [`hardware/plastics/v1.4.0`](https://github.com/Valar-Systems/Ropener/tree/main/hardware/plastics/v1.4.0). Earlier revisions remain in the repo for anyone who already built one.
 
 ## How to build
 
@@ -91,7 +92,8 @@ Everything the build needs is below. For the full, maintained list see the [Bill
 | 1.6 mm rope | 30 ft |
 | PTFE tubing (pre-cut: 2 × 10 mm, 2 × 40 mm, 2 × 70 mm) | 6 |
 | M3 square nut | 4 |
-| M3 × 35 mm button-head screw | 3 |
+| M3 × 35 mm button-head screw (2 mm hex) | 3 |
+| Spring (0.8 × 5 × 15 mm) | 1 |
 | V-groove pulley | 1 |
 | M3 × 10 mm flat-head screw | 2 |
 | M3 × 15 mm button-head screw | 3 |
@@ -134,7 +136,7 @@ This device works on the following curtain types.
 4. **Attach the drive gear.** Fit the **MK8 drive gear** onto the motor shaft and secure it with its **set screw, using the 1.5 mm hex driver**. Snug it just enough to hold position — you'll fine-tune the position later before fully tightening.
 
 <!-- 📷 media/build-guide/09-arms.png — arm with M3×15mm button head (red), one 633ZZ bearing (green), M3 square nut (orange) -->
-5. **Assemble the two arms.** Each arm uses an **M3 × 15 mm button-head screw**, **one 633ZZ bearing (3 × 13 × 5 mm)**, and an **M3 square nut**. **On one of the two arms, also seat a third M3 square nut into its pocket now** — that pocket is inaccessible once the arms are mated, and the **M3 × 35 mm clamp screw** in Step 8 threads into this nut to pull the arm pair against the drive pulley. Build both arms the same way.
+5. **Assemble the two arms.** Each arm uses an **M3 × 15 mm button-head screw**, **one 633ZZ bearing (3 × 13 × 5 mm)**, and an **M3 square nut**. **On arm-right, also seat a third M3 square nut into its pocket now** — that pocket is inaccessible once the arms are mated, and the **M3 × 35 mm clamp screw** in Step 8 threads into this nut to pull the arm pair against the drive pulley. Otherwise build both arms the same way.
 
 <!-- 📷 media/build-guide/10-arms-connector.png — plastic connector + both arms on motor, 2× M3×35mm screws -->
 6. **Attach the arms to the motor.** Fasten the plastic connector and **both arms** to the motor using **two M3 × 35 mm button-head screws** (two of the three arm assembly screws).
@@ -142,8 +144,8 @@ This device works on the following curtain types.
 <!-- 📷 media/build-guide/11-pulley-alignment.png — drive pulley aligned with the two idler pulleys -->
 7. **Check alignment.** Make sure the **drive pulley is perfectly aligned** with the two idler pulleys.
 
-<!-- 📷 media/build-guide/12-arms-bottom.png — M3×35mm screw joining bottom of both arms (do not tighten) -->
-8. **Join the bottom of the arms.** Use the third **M3 × 35 mm screw** to connect the bottom of both arms — it threads into the square nut you seated in Step 5 and clamps the arm pair against the drive pulley. **Do not tighten yet** — you'll do this after the rope is connected to the pulley.
+<!-- 📷 media/build-guide/12-arms-bottom.png — spring on the M3×35mm clamp screw, joining bottom of both arms (do not tighten) -->
+8. **Join the bottom of the arms.** Slide the **spring** onto the third **M3 × 35 mm screw**, then insert the screw from the outside of **arm-left** so the spring sits in the large hole there. Thread it through to the square nut you seated in arm-right in Step 5 — the spring keeps the arm pair pressed against the drive pulley. **Do not tighten yet** — you'll do this after the rope is connected to the pulley.
 
 <!-- 📷 media/build-guide/13-mounting-squares.png — foam mounting squares applied to the marked area on the back -->
 9. **Apply the mounting squares.** Wipe the marked area on the back of the body clean and dry, then press the **five 1" foam mounting squares** firmly into place.
@@ -222,8 +224,8 @@ The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each
 4. **Mount the motor directly below the elbow** so the rope runs straight down.
 
 <!-- 📷 media/build-guide/29-rope-to-pulley.png — loosen clamp screw, push rope over pulley, re-tighten clamp; carriage tension screw -->
-5. **Attach the rope to the motor pulley.** Loosen the clamp screw, push the rope over the pulley, then re-secure the clamp screw.
-   - ⚠️ **Don't overtighten** the clamp screw — the motor won't be able to turn it. But if it's too loose, the pulley won't grip the rope.
+5. **Attach the rope to the motor pulley.** Loosen the clamp screw, push the rope over the pulley, then re-tighten the clamp screw with the 2 mm hex driver.
+   - ⚠️ Tighten until the **head of the clamp screw sits flush with the outside wall of arm-left** — the spring then provides the right grip. Going further makes it too tight for the motor to turn; stopping short leaves the pulley too loose to grip the rope.
 6. **Tension the rope.** Loosen the screw on the carriage, pull the excess rope out until the rope is taut, then tighten it down.
 
 > 🔧 **Moving it by hand:** to turn the rope manually, only **PULL UP** from the motor pulley — **never pull down** on the rope.
