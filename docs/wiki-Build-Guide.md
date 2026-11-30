@@ -25,9 +25,9 @@ Assembling a Ropener takes about **20 minutes** with three common hand tools —
 > 💬 **Trouble with anything?** Email Daniel at **daniel@valarsystems.com**, or [open an issue](https://github.com/Valar-Systems/Ropener/issues).
 
 <!--
-  IMAGES: the step figures from "Ropener DIY guide.pdf" still need to be exported to
-  media/build-guide/ and embedded where the <!-- 📷 ... --> comments below mark them.
-  Suggested filenames are given in each comment.
+  IMAGES: motor-body steps 1–8 are rendered from the Fusion model ("Ropener 1.4.0") into
+  media/build-guide/. The remaining figures still need to be added where the <!-- 📷 ... -->
+  comments below mark them. Suggested filenames are given in each comment.
 -->
 
 ---
@@ -123,29 +123,37 @@ This device works on the following curtain types.
 
 ## Motor body assembly
 
-<!-- 📷 media/build-guide/05-motor-in-housing.png — motor seated in housing, wires pointing down, two M3×10 screws -->
 1. **Mount the motor.** Place the motor into the housing with the **wires pointing down**, and secure it with **two black M3 × 10 mm screws**.
 
-<!-- 📷 media/build-guide/06a-pcb-mounted.png — PCB on wall plate with 4 thread-forming screws; 📷 06b-motor-wires.png — 4 motor wires to screw terminals (blue/red/green/black) -->
-2. **Mount the PCB and wire the motor.** With the plastic **facing up**, attach the PCB to the wall plate using the **four M3 × 10 mm plastic thread-forming screws**. Then connect the **four motor wires** to the screw terminals — you may need to cut and strip the wire ends.
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/05-motor-in-housing.png" width="60%" alt="motor seated in housing, secured with two M3×10 screws" /></p>
 
-<!-- 📷 media/build-guide/07-wallplate-buttons.png — buttons in holes, wall plate attached with 4 screws -->
+2. **Mount the PCB and wire the motor.** With the plastic **facing up**, attach the PCB to the wall plate using the **four M3 × 10 mm plastic thread-forming screws**. Then plug the **motor's 4-pin connector** into the **white XH socket** on the PCB.
+
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/06a-pcb-mounted.png" width="48%" alt="PCB on wall plate with 4 thread-forming screws" /> <img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/06b-motor-wires.png" width="48%" alt="motor's 4-pin connector plugged into the white XH socket on the PCB" /></p>
+
 3. **Fit the buttons and close the body.** Place the buttons into their holes, then attach the wall plate to the housing using **four M3 thread-forming screws**.
 
-<!-- 📷 media/build-guide/08-drive-pulley.png — MK8 drive gear on motor shaft, set screw tightened with 1.5 mm hex -->
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/07-wallplate-buttons.png" width="60%" alt="buttons in holes, wall plate attached with 4 screws" /></p>
+
 4. **Attach the drive gear.** Fit the **MK8 drive gear** onto the motor shaft and secure it with its **set screw, using the 1.5 mm hex driver**. Snug it just enough to hold position — you'll fine-tune the position later before fully tightening.
 
-<!-- 📷 media/build-guide/09-arms.png — arm with M3×15mm button head (red), one 633ZZ bearing (green), M3 square nut (orange) -->
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/08-drive-pulley.png" width="60%" alt="MK8 drive gear on motor shaft, set screw tightened with 1.5 mm hex" /></p>
+
 5. **Assemble the two arms.** Each arm uses an **M3 × 15 mm button-head screw**, **one 633ZZ bearing (3 × 13 × 5 mm)**, and an **M3 square nut**. **On arm-right, also seat a third M3 square nut into its pocket now** — that pocket is inaccessible once the arms are mated, and the **M3 × 35 mm clamp screw** in Step 8 threads into this nut to pull the arm pair against the drive pulley. Otherwise build both arms the same way.
 
-<!-- 📷 media/build-guide/10-arms-connector.png — plastic connector + both arms on motor, 2× M3×35mm screws -->
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/09-arms.png" width="60%" alt="arm with M3×15mm button head (red), one 633ZZ bearing (green), M3 square nut (orange)" /></p>
+
 6. **Attach the arms to the motor.** Fasten the plastic connector and **both arms** to the motor using **two M3 × 35 mm button-head screws** (two of the three arm assembly screws).
 
-<!-- 📷 media/build-guide/11-pulley-alignment.png — drive pulley aligned with the two idler pulleys -->
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/10-arms-connector.png" width="60%" alt="plastic connector + both arms on motor, 2× M3×35mm screws" /></p>
+
 7. **Check alignment.** Make sure the **drive pulley is perfectly aligned** with the two idler pulleys.
 
-<!-- 📷 media/build-guide/12-arms-bottom.png — spring on the M3×35mm clamp screw, joining bottom of both arms (do not tighten) -->
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/11-pulley-alignment.png" width="60%" alt="drive pulley aligned with the two idler pulleys" /></p>
+
 8. **Join the bottom of the arms.** Slide the **spring** onto the third **M3 × 35 mm screw**, then insert the screw from the outside of **arm-left** so the spring sits in the large hole there. Thread it through to the square nut you seated in arm-right in Step 5 — the spring keeps the arm pair pressed against the drive pulley. **Do not tighten yet** — you'll do this after the rope is connected to the pulley.
+
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/12-arms-bottom.png" width="60%" alt="spring on the M3×35mm clamp screw, joining bottom of both arms (do not tighten)" /></p>
 
 <!-- 📷 media/build-guide/13-mounting-squares.png — foam mounting squares applied to the marked area on the back -->
 9. **Apply the mounting squares.** Wipe the marked area on the back of the body clean and dry, then press the **five 1" foam mounting squares** firmly into place.
