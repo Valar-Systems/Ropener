@@ -29,7 +29,7 @@ There is a carriage attached to the back of each curtain panel. A string runs th
 
 At the heart of the device is our custom PCB which uses an ESP32 and Trinamic TMC2209 stepper driver. The motor is dead silent.
 
-The latest **v1.1** hardware revision uses a smaller-diameter MK8 drive gear that boosts the pull strength from 11 lb to **15 lb**, swaps to a single larger bearing per arm (fewer parts), and uses pre-cut PTFE tubes. See the [hardware notes](hardware/README.md) for details.
+The latest **v1.4** hardware revision redesigns the arms and arm connector: the connector now has two printed tubes that pass through new pivot holes in the arms. It builds on earlier revisions that boosted the pull strength from 11 lb to **15 lb** with a smaller-diameter MK8 drive gear, moved to a single larger bearing per arm (fewer parts), and switched to pre-cut PTFE tubes. See the [hardware notes](hardware/README.md) for details.
 
 ## Will it work on your curtains?
 
