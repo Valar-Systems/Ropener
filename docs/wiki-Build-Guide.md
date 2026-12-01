@@ -166,7 +166,7 @@ This device works on the following curtain types.
 
 > **How many carriages?** The standard build uses **two** (one single-screw, one double-screw). How carriage count should scale as the number of curtain panels grows is not documented yet — **TODO**.
 
-<!-- 📷 media/build-guide/15-setup-overview.png — rail layout: pulley, 1-screw carriage, 2-screw carriage, motor side -->
+<p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/15-setup-overview.png" width="100%" alt="Rod layout from end to end: pulley end, carriage with one top screw, carriage with two top screws, rope elbow on the motor side" /></p>
 
 The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each length**:
 
@@ -176,14 +176,17 @@ The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each
 | Medium | 40 mm | 2 |
 | Long | 70 mm | 2 |
 
-<!-- 📷 media/build-guide/16-long-tubes.png — 2 long tubes placed, top plastic attached with 2 screws -->
 1. **Long tubes.** Place the **two long tubes**, then attach the top plastic using **two M3 thread-forming screws**.
 
-<!-- 📷 media/build-guide/17-pulley-end.png — pulley end: short tubes, V-groove pulley with M3×15mm button head, square nut, M3 thread-forming -->
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/16-long-tubes.png" width="55%" alt="Rope elbow: two long tubes in place, top plastic attached with two thread-forming screws" /></p>
+
 2. **Pulley end.** Fit the **short tubes**, then the **V-groove pulley** held by an **M3 × 15 mm button-head screw**, secured with an **M3 square nut** and an **M3 thread-forming screw**.
 
-<!-- 📷 media/build-guide/18-carriages-medium.png — 1 medium tube per carriage, top plastic over tubes, 4 side screws -->
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/17-pulley-end.png" width="55%" alt="Pulley end: short tubes, V-groove pulley on an M3 x 15 mm screw with square nut, and one thread-forming screw" /></p>
+
 3. **Carriages — build two.** For **each** carriage, place **one medium tube** in, set the top plastic over the tubes, and drive **four M3 thread-forming screws into the sides** (four per carriage, **eight total**). Then add the **top screws that tell the two carriages apart — one on the first carriage, two on the second** (**three total**); these become the rope clamp/tension screws later (see [Rope routing and tensioning](#rope-routing-and-tensioning)).
+
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/18-carriages-medium.png" width="60%" alt="Both carriages from front and back: one medium tube each, top plastic over it, four side screws, and one or two top screws" /></p>
 
 > **Curtain-side screw count:** 2 (long tubes) + 1 (pulley end) + 8 (carriage sides) + 3 (carriage tops) = **14 M3 × 10 thread-forming screws**. With the **8** in the motor body, a full build uses **22** — matching the [Bill of Materials](https://github.com/Valar-Systems/Ropener/blob/main/docs/BOM-V2.0.md).
 
