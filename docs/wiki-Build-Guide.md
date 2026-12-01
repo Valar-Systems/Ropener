@@ -25,10 +25,9 @@ Assembling a Ropener takes about **20 minutes** with three common hand tools —
 > 💬 **Trouble with anything?** Email Daniel at **daniel@valarsystems.com**, or [open an issue](https://github.com/Valar-Systems/Ropener/issues).
 
 <!--
-  IMAGES: the motor-body, curtain-rail and rope figures are rendered from the Fusion model
-  ("Ropener 1.4.0") into media/build-guide/. The remaining figures (foam squares and the
-  curtain-type photos) still need to be added where the <!-- 📷 ... --> comments below mark
-  them. Suggested filenames are given in each comment.
+  IMAGES: every step figure is rendered from the Fusion model ("Ropener 1.4.0") into
+  media/build-guide/ (highlighted CAD views: new parts blue, screws red, bearings green,
+  nuts orange, spring purple, rope yellow).
 -->
 
 ---
@@ -156,8 +155,9 @@ This device works on the following curtain types.
 
    <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/12-arms-bottom.png" width="60%" alt="spring on the M3×35mm clamp screw, joining bottom of both arms (do not tighten)" /></p>
 
-<!-- 📷 media/build-guide/13-mounting-squares.png — foam mounting squares applied to the marked area on the back -->
 9. **Apply the mounting squares.** Wipe the marked area on the back of the body clean and dry, then press the **five 1" foam mounting squares** firmly into place.
+
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/13-mounting-squares.png" width="55%" alt="Five 1-inch foam mounting squares on the back of the wall plate: one in each corner and one in the center" /></p>
 
 ---
 
@@ -206,18 +206,18 @@ The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each
 - **Glide tape is usually required**, because grommets create too much friction. Glide tape is a thick plastic tape applied to the top of the rod that reduces friction.
 - The carriage hangs freely **behind the first loop** of the curtain panel.
 
-<!-- 📷 media/build-guide/24-grommet.png — glide tape on rod + carriage behind first loop -->
+<p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/24-grommet.png" width="60%" alt="Grommet curtain: glide tape on top of the rod, carriage hanging behind the first loop of the panel" /></p>
 
 ### Back-tab
 - Use the **toothed clamps**: clamp the back tab between the clamp and the carriage, then secure with **M3 thread-forming screws** on the back.
 
-<!-- 📷 media/build-guide/25-backtab.png — toothed clamp clamping the back tab, screws on the back -->
+<p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/25-backtab.png" width="55%" alt="Back-tab curtain: the tab is clamped between the carriage and the toothed clamp, screws on the back" /></p>
 
 ### Ring
 - Use **zip ties** through the two slots in the carriage.
 - Keep the **excess tail and the zip-tie head on the back side** of the carriage so they don't interfere with the rings.
 
-<!-- 📷 media/build-guide/26-ring.png — zip tie through carriage slots, head on back side -->
+<p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/26-ring.png" width="55%" alt="Ring curtain: zip tie through both carriage slots and around the ring, head and tail on the back" /></p>
 
 ### Top-tab
 - Not formally tested, but it's expected to work well using the **same approach as back-tab**.
