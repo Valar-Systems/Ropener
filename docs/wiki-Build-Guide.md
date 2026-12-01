@@ -25,9 +25,10 @@ Assembling a Ropener takes about **20 minutes** with three common hand tools —
 > 💬 **Trouble with anything?** Email Daniel at **daniel@valarsystems.com**, or [open an issue](https://github.com/Valar-Systems/Ropener/issues).
 
 <!--
-  IMAGES: motor-body steps 1–8 are rendered from the Fusion model ("Ropener 1.4.0") into
-  media/build-guide/. The remaining figures still need to be added where the <!-- 📷 ... -->
-  comments below mark them. Suggested filenames are given in each comment.
+  IMAGES: the motor-body, curtain-rail and rope figures are rendered from the Fusion model
+  ("Ropener 1.4.0") into media/build-guide/. The remaining figures (foam squares and the
+  curtain-type photos) still need to be added where the <!-- 📷 ... --> comments below mark
+  them. Suggested filenames are given in each comment.
 -->
 
 ---
@@ -194,8 +195,9 @@ The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each
 
 ## Attaching to your curtains
 
-<!-- 📷 media/build-guide/20a-elbow-ziptie.png — motor-side rope elbow zip-tied to rod wall mount; 📷 20b-pulley-ziptie.png — pulley zip-tied to far wall mount -->
 1. **Mount the rope elbow (motor side).** Zip-tie the hole of the elbow to your curtain-rod wall mount.
+
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/20a-elbow-ziptie.png" width="48%" alt="Rope elbow zip-tied through its slot to the curtain-rod wall mount" /> <img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/20b-pulley-ziptie.png" width="48%" alt="Pulley end zip-tied through its slot to the wall mount at the far end" /></p>
 2. **Mount the pulley (far side).** Zip-tie the pulley to the wall mount at the opposite end.
 3. **Pick your curtain type** below and follow the matching steps.
 
@@ -226,16 +228,19 @@ The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each
 
 > If you have **back-tab or ring** curtains, attach the carriages to the curtains **first**.
 
-<!-- 📷 media/build-guide/27-rope-routing.png — rope path: through motor-side elbow, both ends exit the 2-screw carriage (Exit 1 / Exit 2) -->
 1. **Route the rope** through the **motor-side elbow first**.
+
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/27-rope-routing.png" width="60%" alt="Carriage with two top screws: both rope ends are clamped under the top screws, the other strand slides through the tube" /></p>
 2. Route both rope ends so they **exit from the carriage that has two screws on top** (Exit 1 and Exit 2).
 3. **Leave the carriage clamp screw loose for now** — only screw it down at the very end, once you've found the correct rope position.
 
-<!-- 📷 media/build-guide/28-motor-below-elbow.png — motor mounted directly below the elbow so the rope is straight -->
 4. **Mount the motor directly below the elbow** so the rope runs straight down.
 
-<!-- 📷 media/build-guide/29-rope-to-pulley.png — loosen clamp screw, push rope over pulley, re-tighten clamp; carriage tension screw -->
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/28-motor-below-elbow.png" width="60%" alt="Motor mounted directly below the rope elbow so the rope runs straight down" /></p>
+
 5. **Attach the rope to the motor pulley.** Loosen the clamp screw, push the rope over the pulley, then re-tighten the clamp screw with the 2 mm hex driver.
+
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/29-rope-to-pulley.png" width="60%" alt="Rope wrapped around the drive gear between the two bearings; clamp screw re-tightened until flush with arm-left" /></p>
    - ⚠️ Tighten until the **head of the clamp screw sits flush with the outside wall of arm-left** — the spring then provides the right grip. Going further makes it too tight for the motor to turn; stopping short leaves the pulley too loose to grip the rope.
 6. **Tension the rope.** Loosen the screw on the carriage, pull the excess rope out until the rope is taut, then tighten it down.
 
