@@ -15,11 +15,11 @@ current build guide straight from the repo. Regenerate it whenever
 | File | Role |
 | --- | --- |
 | `BOM-V2.0.md` | Bill of Materials, human-readable source (also linked from the wiki) |
-| `Ropener-User-Guide.md` | Markdown copy of the user guide |
+| `Ropener-User-Guide.md` | User Guide, human-readable source (`make_user_guide.py` renders it) |
 | `make_bom.py` | Renders the BOM `.docx` |
 | `make_box_insert.py` | Renders the box-insert `.png` + `.pdf` |
 | `make_user_guide.py` | Renders the user-guide `.docx` |
-| `make_build_guide.py` | Renders the printable build guide from `wiki-Build-Guide.md` + `../media/build-guide/` (`.docx`, then `.pdf` via Word) |
+| `make_build_guide.py` | Renders the printable build guide from `wiki-Build-Guide.md` + `../media/build-guide/` (`.docx`, then `.pdf` via Word). The step images are rendered from Fusion with [`../tools/build-guide/`](../tools/build-guide) |
 | `Ropener-Build-Guide.pdf` | The printable build guide (US Letter), generated but tracked |
 | `valar-logo-black.png`, `valar-logo-white.png` | Brand assets used by the generators |
 | `wiki-*.md` | Mirror of the GitHub wiki pages |
@@ -55,10 +55,8 @@ Each script writes into `dist/`.
 
 Then upload the finals from `dist/` to the Valar Drive.
 
-## Known caveat
+## Single source
 
-The user-guide content currently lives in **two** places: inline in
-`make_user_guide.py` and again in `Ropener-User-Guide.md`; `make_bom.py`
-likewise duplicates `BOM-V2.0.md` by hand. Keep them in sync when editing. The
-proper long-term fix is to have the generators read the markdown directly so
-there is a single source of truth.
+Each generator parses its markdown at build time (`BOM-V2.0.md`,
+`Ropener-User-Guide.md`, `wiki-Build-Guide.md`), so edit only the `.md` and
+re-run the script.

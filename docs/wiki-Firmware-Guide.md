@@ -163,7 +163,7 @@ Use this to customize the firmware, or to update over Wi-Fi (OTA) after the firs
 
 > 🔧 **Flashing a customized build through the browser?** Run `esphome compile Ropener-VAL3100-2.6.1.yml` to produce your own `*.factory.bin` (ESPHome writes it under `.esphome/build/<device-name>/…`), then flash it with Path A from step 2.
 
-> 📝 **Wi-Fi survives updates.** Re-flashing does **not** erase your saved Wi-Fi network or your runtime settings — they live in a separate area of flash. You only re-provision Wi-Fi after a deliberate Wi-Fi reset (hold Button 3, see the [User Guide](User-Guide#9-resetting-wi-fi)).
+> 📝 **Wi-Fi survives updates.** Re-flashing does **not** erase your saved Wi-Fi network or your runtime settings — they live in a separate area of flash. You only re-provision Wi-Fi after a deliberate Wi-Fi reset (hold Button 3, see the [User Guide](User-Guide#9-resetting-wi-fi-or-security)).
 
 ---
 
