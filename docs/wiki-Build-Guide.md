@@ -140,7 +140,7 @@ This device works on the following curtain types.
 
    <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/08-drive-pulley.png" width="60%" alt="MK8 drive gear on motor shaft, set screw tightened with 1.5 mm hex" /></p>
 
-5. **Assemble the two arms.** Each arm uses an **M3 × 15 mm button-head screw**, **one 633ZZ bearing (3 × 13 × 5 mm)**, and an **M3 square nut**. **On arm-right, also seat a third M3 square nut into its pocket** — the **M3 × 35 mm clamp screw** in Step 8 threads into this nut to pull the arm pair against the drive pulley. Otherwise build both arms the same way.
+5. **Assemble the two arms.** Each arm uses an **M3 × 15 mm button-head screw**, **one 633ZZ bearing (3 × 13 × 5 mm)**, and an **M3 square nut**. **On arm-right, also seat a third M3 square nut into its pocket** — the **M3 × 35 mm clamp screw** threads into this nut later, once the rope is on the drive gear ([Rope routing and tensioning](#rope-routing-and-tensioning), step 6). Otherwise build both arms the same way.
 
    <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/09-arms.png" width="60%" alt="arm with M3×15mm button head (red), one 633ZZ bearing (green), M3 square nut (orange)" /></p>
 
@@ -152,11 +152,9 @@ This device works on the following curtain types.
 
    <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/11-pulley-alignment.png" width="60%" alt="drive pulley aligned with the two idler pulleys" /></p>
 
-8. **Join the bottom of the arms.** Slide the **spring** onto the third **M3 × 35 mm screw**, then insert the screw from the outside of **arm-left** so the spring sits in the large hole there. Thread it through to the square nut you seated in arm-right in Step 5 — the spring keeps the arm pair pressed against the drive pulley. **Do not tighten yet** — you'll do this after the rope is connected to the pulley.
+> **Set aside the third M3 × 35 mm screw and the spring.** They close the bottom of the arms, but only after the rope is around the drive gear — once that screw is in, the rope can't get onto the gear. See [Rope routing and tensioning](#rope-routing-and-tensioning), step 6.
 
-   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/12-arms-bottom.png" width="60%" alt="spring on the M3×35mm clamp screw, joining bottom of both arms (do not tighten)" /></p>
-
-9. **Apply the mounting squares.** Wipe the marked area on the back of the body clean and dry, then press the **five 1" foam mounting squares** firmly into place.
+8. **Apply the mounting squares.** Wipe the marked area on the back of the body clean and dry, then press the **five 1" foam mounting squares** firmly into place.
 
    <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/13-mounting-squares.png" width="55%" alt="Five 1-inch foam mounting squares on the back of the wall plate: one in each corner and one in the center" /></p>
 
@@ -239,11 +237,16 @@ The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each
 
    <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/28-motor-below-elbow.png" width="60%" alt="Motor mounted directly below the rope elbow so the rope runs straight down" /></p>
 
-5. **Attach the rope to the motor pulley.** Loosen the clamp screw, push the rope over the pulley, then re-tighten the clamp screw with the 2 mm hex driver.
+5. **Put the rope on the drive gear.** With the bottom of the arms still open, wrap the rope around the **drive gear**, between the gear and the two bearings.
 
-   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/29-rope-to-pulley.png" width="60%" alt="Rope wrapped around the drive gear between the two bearings; clamp screw re-tightened until flush with arm-left" /></p>
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/29-rope-to-pulley.png" width="60%" alt="Rope wrapped around the drive gear between the two bearings; the clamp-screw hole in arm-left is still empty" /></p>
+
+6. **Close the arms with the clamp screw.** Slide the **spring** onto the third **M3 × 35 mm screw**, insert the screw from the outside of **arm-left** so the spring sits in the large hole there, and thread it into the square nut in arm-right with the 2 mm hex driver. The spring keeps the arms pressed against the drive gear.
+
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/12-arms-bottom.png" width="60%" alt="Spring on the M3 × 35 mm clamp screw, inserted from the outside of arm-left into the square nut in arm-right" /></p>
+   - To take the rope off the gear later, remove the clamp screw first.
    - ⚠️ Tighten until the **head of the clamp screw sits flush with the outside wall of arm-left** — the spring then provides the right grip. Going further makes it too tight for the motor to turn; stopping short leaves the pulley too loose to grip the rope.
-6. **Tension the rope.** Loosen the screw on the carriage, pull the excess rope out until the rope is taut, then tighten it down.
+7. **Tension the rope.** Loosen the screw on the carriage, pull the excess rope out until the rope is taut, then tighten it down.
 
 > 🔧 **Moving it by hand:** to turn the rope manually, only **PULL UP** from the motor pulley — **never pull down** on the rope.
 
