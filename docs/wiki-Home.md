@@ -16,7 +16,7 @@ Control it from its built-in web page, the on-device buttons, or your smart home
 
 ## 🔧 Just got your kit? Start here
 
-**[Step-by-step Build Guide](Build-Guide)**: every step has a picture of exactly which part goes where. It takes about 20 minutes with three hand tools, and there's no soldering.
+**[Step-by-step Build Guide](Build-Guide)**: every step has a picture of exactly which part goes where. It takes about 20 minutes with the three hand tools in your kit, and there's no soldering.
 
 **[🖨️ Printable Build Guide (PDF)](https://github.com/Valar-Systems/Ropener/blob/main/docs/Ropener-Build-Guide.pdf)**: the same guide on US Letter paper, if you'd rather build from a printout.
 

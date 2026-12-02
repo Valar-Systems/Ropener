@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/ropener_kit.jpg" width="70%" alt="Ropener kit parts laid out" />
 </p>
 
-Assembling a Ropener takes about **20 minutes** with three common hand tools — no soldering. It comes together in three stages: the **motor body**, the **curtain-rail carriages**, and **attaching it to your curtains**. Follow whichever guide below suits you — they all cover the same build.
+Assembling a Ropener takes about **20 minutes** with the three hand tools that come in the kit — no soldering. It comes together in three stages: the **motor body**, the **curtain-rail carriages**, and **attaching it to your curtains**. Follow whichever guide below suits you — they all cover the same build.
 
 > 🆕 **Current hardware — v1.4.0.** Notable changes since v1.0:
 > - **Stronger pull (11 lb → 15 lb)** from a smaller-diameter **MK8** drive gear (replaces the MK7).
@@ -50,7 +50,7 @@ Assembling a Ropener takes about **20 minutes** with three common hand tools —
 
 ### 🧰 Tools required
 
-> Your kit may or may not include these — the goal is to provide them, but that may not be implemented yet.
+> ✅ **All three tools come in your kit.** Building from your own parts? These are the sizes you need.
 
 | Tool | Size |
 | --- | --- |

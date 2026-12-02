@@ -40,6 +40,8 @@
 
 ## Assembly Tools Required
 
+All three come in the Ropener kit.
+
 | Part | Qty | Description |
 | :--- | :---: | :--- |
 | Screwdriver, Phillips No. 1 | 1 | [Phillips No. 1](https://valarsystems.com/products/phillips-no-1-screw-driver). |
