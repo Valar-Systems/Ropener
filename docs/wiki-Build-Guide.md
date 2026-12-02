@@ -211,7 +211,7 @@ The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each
 ### Back-tab
 - Use the **toothed clamps**: clamp the back tab between the clamp and the carriage, then secure with **M3 thread-forming screws** on the back.
 
-<p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/25-backtab.png" width="55%" alt="Back-tab curtain: the tab is clamped between the carriage and the toothed clamp, screws on the back" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/25-backtab.png" width="75%" alt="Back-tab curtain: the tab sits between the clamp's toothed front jaw and the carriage; two screws on the back tighten the clamp" /></p>
 
 ### Ring
 - Use **zip ties** through the two slots in the carriage.
