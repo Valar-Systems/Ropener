@@ -180,6 +180,7 @@ The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each
 1. **Long tubes.** Place the **two long tubes**, then attach the top plastic using **two M3 thread-forming screws**.
 
    <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/16-long-tubes.png" width="55%" alt="Rope elbow: two long tubes in place, top plastic attached with two thread-forming screws" /></p>
+   - The curved bottom piece is symmetric, so it goes in **either direction**. If it looks slightly off one way, flip it end-for-end and use whichever way sits **flush** with the top piece.
 
 2. **Pulley end.** Fit the **short tubes**, then the **V-groove pulley** held by an **M3 × 15 mm button-head screw**, secured with an **M3 square nut** and an **M3 thread-forming screw**.
 
