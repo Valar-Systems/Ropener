@@ -7,9 +7,10 @@
 
 **Getting Started**
 - [Home](Home)
+- [🔧 Build Guide](Build-Guide) (start here)
+- [🖨️ Build Guide (PDF)](https://github.com/Valar-Systems/Ropener/blob/main/docs/Ropener-Build-Guide.pdf)
 
 **Build & Install**
-- [Build Guide](Build-Guide)
 - [Installation Guide](Installation-Guide)
 - [Bill of Materials](https://github.com/Valar-Systems/Ropener/blob/main/docs/BOM-V2.0.md)
 

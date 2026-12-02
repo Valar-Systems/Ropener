@@ -18,10 +18,10 @@ Assembling a Ropener takes about **20 minutes** with three common hand tools —
 
 | Guide | Best for |
 | :-- | :-- |
-| 🖼️ **[Illustrated print guide](https://canva.link/tmpoyau5pfkddx3)** | A diagram for every screw — follow along step by step |
+| 📝 **[Step by step, with pictures](#motor-body-assembly)** (this guide) | Start here: every step shows exactly which part goes where |
+| 🖨️ **[Printable PDF](https://github.com/Valar-Systems/Ropener/blob/main/docs/Ropener-Build-Guide.pdf)** | The same steps on paper (US Letter) |
 | 🎬 **[Video walkthrough](https://www.youtube.com/watch?v=uowt6jLxNso)** | The big picture and the fiddly parts in motion |
-| 📝 **[Written steps](#motor-body-assembly)** (on this page) | Quick reference and searching |
-| 🖨️ **[Printable PDF](https://github.com/Valar-Systems/Ropener/raw/main/docs/Ropener-Build-Guide.pdf)** | A paper copy to build from (US Letter) |
+| 🖼️ **[Illustrated print guide](https://canva.link/tmpoyau5pfkddx3)** | A diagram for every screw — follow along step by step |
 
 > 💬 **Trouble with anything?** Email Daniel at **daniel@valarsystems.com**, or [open an issue](https://github.com/Valar-Systems/Ropener/issues).
 

@@ -14,12 +14,20 @@ Control it from its built-in web page, the on-device buttons, or your smart home
 
 ---
 
+## 🔧 Just got your kit? Start here
+
+**[Step-by-step Build Guide](Build-Guide)**: every step has a picture of exactly which part goes where. It takes about 20 minutes with three hand tools, and there's no soldering.
+
+**[🖨️ Printable Build Guide (PDF)](https://github.com/Valar-Systems/Ropener/blob/main/docs/Ropener-Build-Guide.pdf)**: the same guide on US Letter paper, if you'd rather build from a printout.
+
+---
+
 ## Quick Start
 
 | Step | What you'll do | Guide |
 | :--: | :--- | :--- |
 | **1** | Get the parts — buy a kit or 3D-print the plastics. | [🛒 Kit](https://valarsystems.com/products/ropener) · [📋 BOM](https://github.com/Valar-Systems/Ropener/blob/main/docs/BOM-V2.0.md) |
-| **2** | Build it (~20 min). | [Build Guide](Build-Guide) |
+| **2** | Build it (~20 min). | [Build Guide](Build-Guide) · [🖨️ PDF](https://github.com/Valar-Systems/Ropener/blob/main/docs/Ropener-Build-Guide.pdf) |
 | **3** | Install it on your curtains. | [Installation Guide](Installation-Guide) |
 | **4** | Flash & configure the firmware. | [Firmware Guide](Firmware-Guide) |
 | **5** | Use it every day. | [User Guide](User-Guide) |
