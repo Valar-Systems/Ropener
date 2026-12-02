@@ -17,7 +17,7 @@ Earlier revisions remain for anyone who already built one: [v1.2.3](plastics/v1.
 # Instructions
 Printable build guide (PDF, US Letter): [`docs/Ropener-Build-Guide.pdf`](../docs/Ropener-Build-Guide.pdf).\
 Step-by-step build guide with pictures: [wiki Build Guide](https://github.com/Valar-Systems/Ropener/wiki/Build-Guide).\
-Video build guide can be found [here](https://youtu.be/uowt6jLxNso).\
+Video build guide can be found [here](https://youtu.be/uowt6jLxNso) (filmed on earlier hardware: the v1.4 clamp spring and hex clamp screw are only in the written guide).\
 Video installation guide can be found [here](https://youtu.be/p8078ezLZHw).
 
 # Parts
