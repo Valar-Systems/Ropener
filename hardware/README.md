@@ -15,6 +15,7 @@ Earlier revisions remain for anyone who already built one: [v1.2.3](plastics/v1.
 - **Foam mounting squares** replace the adhesive command strips, and the kit uses a **24 V 1.5 A** power adapter (v1.2).
 
 # Instructions
+Printable build guide (PDF, US Letter): [`docs/Ropener-Build-Guide.pdf`](../docs/Ropener-Build-Guide.pdf).\
 Image build guide can be found [here](https://canva.link/tmpoyau5pfkddx3).\
 Video build guide can be found [here](https://youtu.be/uowt6jLxNso).\
 Video installation guide can be found [here](https://youtu.be/p8078ezLZHw).

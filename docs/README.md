@@ -6,6 +6,10 @@ that render them. The rendered deliverables (`.docx` / `.pdf` / `.png`) are
 git (see the root `.gitignore`). The print-ready finals are published to the
 Valar Systems Google Drive, the same way firmware binaries go to GitHub Releases.
 
+**Exception:** `Ropener-Build-Guide.pdf` is tracked, so anyone can print the
+current build guide straight from the repo. Regenerate it whenever
+`wiki-Build-Guide.md` or the images in `../media/build-guide/` change.
+
 ## What's tracked (source)
 
 | File | Role |
@@ -15,6 +19,8 @@ Valar Systems Google Drive, the same way firmware binaries go to GitHub Releases
 | `make_bom.py` | Renders the BOM `.docx` |
 | `make_box_insert.py` | Renders the box-insert `.png` + `.pdf` |
 | `make_user_guide.py` | Renders the user-guide `.docx` |
+| `make_build_guide.py` | Renders the printable build guide from `wiki-Build-Guide.md` + `../media/build-guide/` (`.docx`, then `.pdf` via Word) |
+| `Ropener-Build-Guide.pdf` | The printable build guide (US Letter), generated but tracked |
 | `valar-logo-black.png`, `valar-logo-white.png` | Brand assets used by the generators |
 | `wiki-*.md` | Mirror of the GitHub wiki pages |
 
@@ -22,8 +28,8 @@ Valar Systems Google Drive, the same way firmware binaries go to GitHub Releases
 
 - `Ropener Bill of Materials.docx`
 - `Ropener Box Insert.png` / `Ropener Box Insert.pdf`
-- `Ropener User Guide.docx`
-- `Ropener Bill of Materials.pdf`, `Ropener User Guide.pdf` (see Word step below)
+- `Ropener User Guide.docx`, `Ropener Build Guide.docx`
+- `Ropener Bill of Materials.pdf`, `Ropener User Guide.pdf` (see Word step below), `Ropener Build Guide.pdf`
 
 ## Regenerating
 
@@ -32,9 +38,14 @@ pip install python-docx pillow segno      # one-time
 py -3.13 make_bom.py
 py -3.13 make_box_insert.py
 py -3.13 make_user_guide.py
+py -3.13 make_build_guide.py              # also exports the PDF via Word and copies it here
 ```
 
 Each script writes into `dist/`.
+
+- **Build Guide** runs Microsoft Word itself (through PowerShell) to update the
+  table of contents and export the PDF, then copies it to
+  `docs/Ropener-Build-Guide.pdf`. Use `--no-pdf` to write only the `.docx`.
 
 - **Box insert** is fully reproducible on any platform — the script emits both
   the `.png` and the `.pdf` directly.
