@@ -164,7 +164,7 @@ This device works on the following curtain types.
 
 > **Overview.** Along the rod, from one end to the other, you'll have: the **pulley**, a **carriage with one screw on top**, a **carriage with two screws on top**, and the **motor-side** anchor.
 
-> **How many carriages?** The standard build uses **two** (one single-screw, one double-screw). How carriage count should scale as the number of curtain panels grows is not documented yet — **TODO**.
+> **How many carriages?** One per curtain panel. Two panels that meet in the middle use **two**: one with one screw on top and one with two. A **single panel** uses only the **carriage with two screws on top**, because that's the one that clamps both rope ends.
 
 <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/15-setup-overview.png" width="100%" alt="Rod layout from end to end: pulley end, carriage with one top screw, carriage with two top screws, rope elbow on the motor side" /></p>
 
@@ -185,11 +185,11 @@ The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each
 
    <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/17-pulley-end.png" width="55%" alt="Pulley end: short tubes, V-groove pulley on an M3 x 15 mm screw with square nut, and one thread-forming screw" /></p>
 
-3. **Carriages — build two.** For **each** carriage, place **one medium tube** in, set the top plastic over the tubes, and drive **one M3 thread-forming screw into each end** (two per carriage, **four total**). Leave the two holes in the back of the carriage empty — those screws only hold the back-tab holder ([Back-tab curtains: fit the holders](#back-tab-curtains-fit-the-holders)). Then add the **top screws that tell the two carriages apart — one on the first carriage, two on the second** (**three total**); these become the rope clamp/tension screws later (see [Rope routing and tensioning](#rope-routing-and-tensioning)).
+3. **Carriages — build two** (for a single panel, build only the one with two top screws). For **each** carriage, place **one medium tube** in, set the top plastic over the tubes, and drive **one M3 thread-forming screw into each end** (two per carriage, **four total**). Leave the two holes in the back of the carriage empty — those screws only hold the back-tab holder ([Back-tab curtains: fit the holders](#back-tab-curtains-fit-the-holders)). Then add the **top screws that tell the two carriages apart — one on the first carriage, two on the second** (**three total**); these become the rope clamp/tension screws later (see [Rope routing and tensioning](#rope-routing-and-tensioning)).
 
    <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/18-carriages-medium.png" width="60%" alt="Both carriages: one medium tube each, the top plastic over it, a screw in each end, and one or two top screws" /></p>
 
-> **Curtain-side screw count:** 2 (long tubes) + 1 (pulley end) + 4 (carriage ends) + 3 (carriage tops) = **10 M3 × 10 thread-forming screws**, plus **4** for the back-tab holders if you have back-tab curtains (**14**). With the **8** in the motor body, a full build uses up to **22** — matching the [Bill of Materials](https://github.com/Valar-Systems/Ropener/blob/main/docs/BOM-V2.0.md).
+> **Curtain-side screw count:** 2 (long tubes) + 1 (pulley end) + 4 (carriage ends) + 3 (carriage tops) = **10 M3 × 10 thread-forming screws**, plus **4** for the back-tab holders if you have back-tab curtains (**14**). With the **8** in the motor body, a full build uses up to **22** — matching the [Bill of Materials](https://github.com/Valar-Systems/Ropener/blob/main/docs/BOM-V2.0.md). A single-panel build has one carriage, so it uses **3** fewer (**5** fewer with a back-tab holder).
 
 ---
 
