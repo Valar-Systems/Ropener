@@ -16,7 +16,7 @@ Earlier revisions remain for anyone who already built one: [v1.2.3](plastics/v1.
 
 # Instructions
 Printable build guide (PDF, US Letter): [`docs/Ropener-Build-Guide.pdf`](../docs/Ropener-Build-Guide.pdf).\
-Image build guide can be found [here](https://canva.link/tmpoyau5pfkddx3).\
+Step-by-step build guide with pictures: [wiki Build Guide](https://github.com/Valar-Systems/Ropener/wiki/Build-Guide).\
 Video build guide can be found [here](https://youtu.be/uowt6jLxNso).\
 Video installation guide can be found [here](https://youtu.be/p8078ezLZHw).
 
