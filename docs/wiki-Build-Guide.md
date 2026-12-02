@@ -140,7 +140,7 @@ This device works on the following curtain types.
 
    <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/08-drive-pulley.png" width="60%" alt="MK8 drive gear on motor shaft, set screw tightened with 1.5 mm hex" /></p>
 
-5. **Assemble the two arms.** Each arm uses an **M3 × 15 mm button-head screw**, **one 633ZZ bearing (3 × 13 × 5 mm)**, and an **M3 square nut**. **On arm-right, also seat a third M3 square nut into its pocket now** — that pocket is inaccessible once the arms are mated, and the **M3 × 35 mm clamp screw** in Step 8 threads into this nut to pull the arm pair against the drive pulley. Otherwise build both arms the same way.
+5. **Assemble the two arms.** Each arm uses an **M3 × 15 mm button-head screw**, **one 633ZZ bearing (3 × 13 × 5 mm)**, and an **M3 square nut**. **On arm-right, also seat a third M3 square nut into its pocket** — the **M3 × 35 mm clamp screw** in Step 8 threads into this nut to pull the arm pair against the drive pulley. Otherwise build both arms the same way.
 
    <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/09-arms.png" width="60%" alt="arm with M3×15mm button head (red), one 633ZZ bearing (green), M3 square nut (orange)" /></p>
 
