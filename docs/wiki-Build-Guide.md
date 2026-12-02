@@ -42,7 +42,8 @@ Assembling a Ropener takes about **20 minutes** with three common hand tools —
 5. [Curtain rail assembly](#curtain-rail-assembly)
 6. [Attaching to your curtains](#attaching-to-your-curtains)
 7. [Rope routing and tensioning](#rope-routing-and-tensioning)
-8. [Next steps](#next-steps)
+8. [Back-tab curtains: fit the holders](#back-tab-curtains-fit-the-holders)
+9. [Next steps](#next-steps)
 
 ---
 
@@ -184,11 +185,11 @@ The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each
 
    <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/17-pulley-end.png" width="55%" alt="Pulley end: short tubes, V-groove pulley on an M3 x 15 mm screw with square nut, and one thread-forming screw" /></p>
 
-3. **Carriages — build two.** For **each** carriage, place **one medium tube** in, set the top plastic over the tubes, and drive **four M3 thread-forming screws into the sides** (four per carriage, **eight total**). Then add the **top screws that tell the two carriages apart — one on the first carriage, two on the second** (**three total**); these become the rope clamp/tension screws later (see [Rope routing and tensioning](#rope-routing-and-tensioning)).
+3. **Carriages — build two.** For **each** carriage, place **one medium tube** in, set the top plastic over the tubes, and drive **one M3 thread-forming screw into each end** (two per carriage, **four total**). Leave the two holes in the back of the carriage empty — those screws only hold the back-tab holder ([Back-tab curtains: fit the holders](#back-tab-curtains-fit-the-holders)). Then add the **top screws that tell the two carriages apart — one on the first carriage, two on the second** (**three total**); these become the rope clamp/tension screws later (see [Rope routing and tensioning](#rope-routing-and-tensioning)).
 
-   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/18-carriages-medium.png" width="60%" alt="Both carriages from front and back: one medium tube each, top plastic over it, four side screws, and one or two top screws" /></p>
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/18-carriages-medium.png" width="60%" alt="Both carriages: one medium tube each, the top plastic over it, a screw in each end, and one or two top screws" /></p>
 
-> **Curtain-side screw count:** 2 (long tubes) + 1 (pulley end) + 8 (carriage sides) + 3 (carriage tops) = **14 M3 × 10 thread-forming screws**. With the **8** in the motor body, a full build uses **22** — matching the [Bill of Materials](https://github.com/Valar-Systems/Ropener/blob/main/docs/BOM-V2.0.md).
+> **Curtain-side screw count:** 2 (long tubes) + 1 (pulley end) + 4 (carriage ends) + 3 (carriage tops) = **10 M3 × 10 thread-forming screws**, plus **4** for the back-tab holders if you have back-tab curtains (**14**). With the **8** in the motor body, a full build uses up to **22** — matching the [Bill of Materials](https://github.com/Valar-Systems/Ropener/blob/main/docs/BOM-V2.0.md).
 
 ---
 
@@ -208,9 +209,7 @@ The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each
 <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/24-grommet.png" width="60%" alt="Grommet curtain: glide tape on top of the rod, carriage hanging behind the first loop of the panel" /></p>
 
 ### Back-tab
-- Use the **toothed clamps**: clamp the back tab between the clamp and the carriage, then secure with **M3 thread-forming screws** on the back.
-
-<p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/25-backtab.png" width="75%" alt="Back-tab curtain: the tab sits between the clamp's toothed front jaw and the carriage; two screws on the back tighten the clamp" /></p>
+- Back-tab curtains use the **toothed back-tab holders**. Fit them **last**, after the rope is routed and tensioned — see [Back-tab curtains: fit the holders](#back-tab-curtains-fit-the-holders).
 
 ### Ring
 - Use **zip ties** through the two slots in the carriage.
@@ -225,7 +224,7 @@ The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each
 
 ## Rope routing and tensioning
 
-> If you have **back-tab or ring** curtains, attach the carriages to the curtains **first**.
+> If you have **ring** curtains, attach the carriages to the curtains **first**. Back-tab holders go on at the very end.
 
 1. **Route the rope** through the **motor-side elbow first**.
 
@@ -249,6 +248,17 @@ The **PTFE tubes come pre-cut** — no cutting needed. You'll have **two of each
 7. **Tension the rope.** Loosen the screw on the carriage, pull the excess rope out until the rope is taut, then tighten it down.
 
 > 🔧 **Moving it by hand:** to turn the rope manually, only **PULL UP** from the motor pulley — **never pull down** on the rope.
+
+---
+
+## Back-tab curtains: fit the holders
+
+> Skip this section unless you have **back-tab** (or top-tab) curtains. The two holes in the back of each carriage are only for this holder's screws.
+
+1. **Fit the holder.** Slip a **toothed back-tab holder** over each carriage so the curtain's back tab sits between the holder's toothed jaw and the **front** of the carriage.
+2. **Screw it on.** Secure each holder with **two M3 thread-forming screws** in the back of the carriage (**four total**). Tightening them pulls the toothed jaw against the tab.
+
+   <p align="center"><img src="https://raw.githubusercontent.com/Valar-Systems/Ropener/main/media/build-guide/25-backtab.png" width="75%" alt="Back-tab curtain: the tab sits between the clamp's toothed front jaw and the carriage; two screws on the back tighten the clamp" /></p>
 
 ---
 
