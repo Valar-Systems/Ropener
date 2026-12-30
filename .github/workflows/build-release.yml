@@ -29,8 +29,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
+      # Pinned so a release is built with the version it was tested with. 2026.12
+      # moves to ESP-IDF 6.1 and stores small settings in a new format that older
+      # firmware can't read: going back to an earlier release would lose them.
+      # Test an upgrade (and going back) on real units before changing this.
       - name: Install ESPHome
-        run: pip install esphome
+        run: pip install esphome==2026.10.2
 
       # On a tag build, stamp the release version (strip a leading "v") so the
       # on-device "Firmware Version" matches the release the unit is running.
