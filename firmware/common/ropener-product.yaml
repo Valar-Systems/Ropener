@@ -82,6 +82,13 @@ esphome:
         - stepper.set_target:
             id: driver
             target: !lambda "return id(global_current_position);"
+        # Still set = the last move never got to save where it ended (crash, power
+        # loss or restart mid-move), so the position just restored is a guess.
+        - lambda: |-
+            if (id(global_moving)) {
+              id(global_position_uncertain) = true;
+              ESP_LOGW("ropener", "Restarted while the curtain was moving: position uncertain, re-home");
+            }
     # Last, once everything is set up and restored:
     - priority: -100.0
       then:
@@ -95,6 +102,7 @@ esphome:
         - component.update: num_centimeters
         - component.update: num_overtravel
         - component.update: mqtt_password
+        - component.update: reset_reason
         # MQTT: every MQTT setting has been restored by now (their on_value /
         # on_turn_on fire during restore and are ignored until mqtt_boot_done).
         - globals.set: { id: mqtt_boot_done, value: 'true' }
@@ -107,6 +115,12 @@ globals:
   - { id: global_distance_steps,   type: int, restore_value: no,  initial_value: '12732' }
   - { id: global_state,            type: int, restore_value: no,  initial_value: '0' }
   - { id: global_current_position, type: int, restore_value: yes, initial_value: '0' }
+  # In flash from just before a move starts until its end position is saved (see
+  # motion_begin / save_position), so finding it set at boot means the position
+  # is uncertain. It then stays set until home is set: a later move saves a
+  # position that is just as wrong, and another restart must still warn.
+  - { id: global_moving,             type: bool, restore_value: yes, initial_value: 'false' }
+  - { id: global_position_uncertain, type: bool, restore_value: no,  initial_value: 'false' }
   # Close overtravel: a full close drives this far PAST 0, then re-zeroes there.
   # The drive is open-loop, so travel lost to rope slip or skipped steps on each
   # close otherwise accumulates into a growing gap; overtravel recovers it every
@@ -215,6 +229,7 @@ stepper:
                       # here is what corrupted v2.7.0.
                       else:
                         - globals.set: { id: global_state, value: "0" }
+                        - script.execute: save_position
                         - cover.template.publish: { id: ropener_cover, current_operation: IDLE }
                         - logger.log: "Stall detected outside homing — motor stopped, position unchanged"
     # The component's half of shutdown counting (see drv_shutdown_seen). On a
@@ -228,6 +243,58 @@ stepper:
           if (code == esphome::tmc2209::DRIVER_ERROR) id(drv_shutdown_seen)->execute("DIAG");
 
 script:
+  # Run before every move, ahead of set_target. If a move is already under way
+  # (a new target mid-move) the flag is in flash already and nothing is written.
+  - id: motion_begin
+    then:
+      - lambda: |-
+          if (id(global_moving)) return;
+          id(global_moving) = true;
+          global_moving->update();
+          if (!global_preferences->sync()) {
+            // sync() drops what it failed to write; stage it again so the
+            // periodic flush retries it.
+            ESP_LOGW("ropener", "Couldn't save the moving flag, will retry");
+            id(global_moving) = false;
+            global_moving->update();
+            id(global_moving) = true;
+            global_moving->update();
+          }
+
+  # Run wherever a move ends or home is set: put the final position in flash now.
+  # Left to ESPHome's periodic flush (every 60 s), a crash or power cut soon after
+  # a move brought back the position from before it, and the next Close could
+  # drive a full travel into the closed end.
+  #
+  # Stops the motor first, so no write here can happen while it turns: steps are
+  # counted by a GPIO interrupt that is held off during a flash write, so a write
+  # mid-move would lose steps. The flag is cleared only once the position is
+  # safely written. Nothing is written when nothing changed.
+  - id: save_position
+    then:
+      - lambda: |-
+          id(driver)->stop();
+          const int pos = id(driver)->current_position;
+          id(global_current_position) = pos;
+          global_current_position->update();
+          if (!global_preferences->sync()) {
+            // Dropped, as in motion_begin: stage it again for the periodic flush.
+            // Flash still holds the old position, so set the flag as well (it may
+            // be clear, when home is set while idle); the next save clears it.
+            ESP_LOGW("ropener", "Couldn't save the curtain position, will retry");
+            id(global_current_position) = ~pos;
+            global_current_position->update();
+            id(global_current_position) = pos;
+            global_current_position->update();
+            id(global_moving) = true;
+            global_moving->update();
+            return;
+          }
+          if (!id(global_moving) || id(global_position_uncertain)) return;
+          id(global_moving) = false;
+          global_moving->update();
+          global_preferences->sync();
+
   # Security-reset hold (Wi-Fi button 15–30 s, see btn3): buzz at 15 s so the
   # customer knows it registered. Restarted on every press, stopped on release.
   - id: recovery_hold_watch
@@ -372,6 +439,7 @@ script:
     then:
       - globals.set: { id: global_state, value: "3" }
       - cover.template.publish: { id: ropener_cover, current_operation: CLOSING }
+      - script.execute: motion_begin
       - stepper.set_speed:
           id: driver
           speed: ${home_speed}
@@ -392,6 +460,8 @@ script:
       - globals.set: { id: global_state, value: "0" }
       - globals.set: { id: global_current_position, value: "0" }
       - globals.set: { id: global_drv_ot_latched, value: "false" }   # position trusted again
+      - globals.set: { id: global_position_uncertain, value: "false" }
+      - script.execute: save_position
       - cover.template.publish: { id: ropener_cover, current_operation: IDLE }
       - logger.log: "Home set to 0"
 
@@ -406,6 +476,7 @@ script:
           target: !lambda "return id(driver)->current_position;"
       - stepper.set_speed: { id: driver, speed: !lambda "return id(global_speed);" }
       - globals.set: { id: global_state, value: "0" }
+      - script.execute: save_position
       - cover.template.publish: { id: ropener_cover, current_operation: IDLE }
       - logger.log: "Homing timed out — aborted, home NOT set (position unchanged)"
 
@@ -423,6 +494,11 @@ script:
   # Declare current position as home (0) — the two-button "set home here" combo.
   - id: set_home_zero
     then:
+      # The end of a Close Overtravel close (state 2) comes here too. It makes up
+      # a few cm of drift, but after a restart mid-move the position can be off by
+      # most of the travel and that close can end anywhere, so it doesn't settle
+      # an uncertain position. Setting home on purpose does.
+      - lambda: 'if (id(global_state) != 2) id(global_position_uncertain) = false;'
       - script.stop: home_timeout
       - stepper.stop: driver
       - stepper.report_position: { id: driver, position: 0 }
@@ -431,6 +507,7 @@ script:
       - globals.set: { id: global_state, value: "0" }
       - globals.set: { id: global_current_position, value: "0" }
       - globals.set: { id: global_drv_ot_latched, value: "false" }   # position trusted again
+      - script.execute: save_position
       - cover.template.publish: { id: ropener_cover, current_operation: IDLE }
       - logger.log: "Home position set to 0"
 
@@ -511,6 +588,9 @@ script:
           condition:
             lambda: 'return id(b1_down) && id(b2_down);'
           then:
+            # Always on purpose, even if a schedule or Home Assistant started a
+            # close during the hold (see the state check in set_home_zero).
+            - globals.set: { id: global_position_uncertain, value: "false" }
             - script.execute: set_home_zero
             - globals.set: { id: b1_consumed, value: "true" }
             - globals.set: { id: b2_consumed, value: "true" }
@@ -1021,16 +1101,19 @@ cover:
     stop_action:
       - stepper.stop: driver
       - globals.set: { id: global_state, value: "0" }
+      - script.execute: save_position
       - cover.template.publish: { id: ropener_cover, current_operation: IDLE }
     open_action:
       - globals.set: { id: global_state, value: "1" }
       - cover.template.publish: { id: ropener_cover, current_operation: OPENING }
+      - script.execute: motion_begin
       - stepper.set_target: { id: driver, target: !lambda return id(global_distance_steps); }
     # A full close targets -overtravel (0 when off); the motion-completion poll
     # re-zeroes when a close finishes below 0.
     close_action:
       - globals.set: { id: global_state, value: "2" }
       - cover.template.publish: { id: ropener_cover, current_operation: CLOSING }
+      - script.execute: motion_begin
       - stepper.set_target: { id: driver, target: !lambda return -id(global_overtravel_steps); }
     # A move to 0% is a full close, so it gets the same overtravel as Close.
     position_action:
@@ -1043,6 +1126,7 @@ cover:
           else:
             - globals.set: { id: global_state, value: "2" }
             - cover.template.publish: { id: ropener_cover, current_operation: CLOSING }
+      - script.execute: motion_begin
       - stepper.set_target:
           id: driver
           target: !lambda |-
@@ -1307,7 +1391,48 @@ text_sensor:
       return {"OK"};
     filters: *publish_on_change
 
-# Motion-completion poll: persist position; flip OPENING/CLOSING back to IDLE
+  # Set at boot when the last restart interrupted a move (see global_moving).
+  # Clears when home is set.
+  - platform: template
+    name: "Position Status"
+    id: position_status
+    icon: "mdi:map-marker-question"
+    entity_category: DIAGNOSTIC
+    web_server: { sorting_weight: 2.9, sorting_group_id: group_diagnostics }
+    update_interval: 1s
+    lambda: |-
+      if (id(global_position_uncertain)) return {"Position uncertain - re-home"};
+      return {"OK"};
+    filters: *publish_on_change
+
+  # Why the device last restarted, to tell a crash from a power cut. Not ESPHome's
+  # `debug` reset_reason: that component writes to flash on every restart before
+  # the motor has been stopped (see save_position for why that matters).
+  - platform: template
+    name: "Reset Reason"
+    id: reset_reason
+    icon: "mdi:restart-alert"
+    entity_category: DIAGNOSTIC
+    web_server: { sorting_weight: 14.1, sorting_group_id: group_diagnostics }
+    update_interval: never   # published once, at end of boot
+    lambda: |-
+      const int reason = (int) esp_reset_reason();
+      switch (reason) {
+        case ESP_RST_POWERON:    return {"Power on"};
+        case ESP_RST_SW:         return {"Restart or update"};
+        case ESP_RST_PANIC:
+        case ESP_RST_CPU_LOCKUP: return {"Crash"};
+        case ESP_RST_INT_WDT:
+        case ESP_RST_TASK_WDT:
+        case ESP_RST_WDT:        return {"Watchdog - firmware stopped responding"};
+        case ESP_RST_BROWNOUT:
+        case ESP_RST_PWR_GLITCH: return {"Power supply dipped"};
+        case ESP_RST_USB:
+        case ESP_RST_JTAG:       return {"USB"};
+      }
+      return {"Other (" + to_string(reason) + ")"};
+
+# Motion-completion poll: track position; on arrival save it and flip OPENING/CLOSING back to IDLE
 # when the stepper reaches target. A close that finishes below 0 just completed
 # its overtravel: that spot is the closed end, so re-zero it. A close stopped
 # short (button, Stop) never gets here -- stop_action clears global_state -- so
@@ -1334,6 +1459,7 @@ interval:
                   - logger.log: "Close overtravel finished — closed end re-zeroed to 0"
                 else:
                   - globals.set: { id: global_state, value: "0" }
+                  - script.execute: save_position
                   - cover.template.publish: { id: ropener_cover, current_operation: IDLE }
             - globals.set: { id: b1_hold_active, value: "false" }
             - globals.set: { id: b2_hold_active, value: "false" }

@@ -361,6 +361,7 @@ Every other reading and setting on the web page has its own topic under the same
 | No setup hotspot appears | Wait a full minute after power-on. If it already joined a network, hold Button 3 for 3–10 seconds to reset Wi-Fi and try again. |
 | Open/Close are reversed | Set the “Motor Direction” setting to **Reversed**. |
 | Position is wrong / drifted | Run homing (Section 5) to recalibrate. |
+| Position Status shows “Position uncertain - re-home” | The device restarted while the curtain was moving (power cut, crash, or a restart or update mid-move), so it may not know where the curtain is. Run homing (Section 5), or hold both buttons for 3 seconds with the curtain fully closed. The message stays until home is set. **Reset Reason** under Diagnostics says why it restarted. |
 | “Update Firmware (GitHub)” didn't update | While it updates, **Firmware Update** shows “Updating… the unit will restart when done”; there's no progress bar, and the device restarts by itself, usually within a minute. If it didn't update, check **Firmware Update** under Diagnostics: it says why the update failed (for example no internet, or GitHub's security certificate couldn't be verified). A failed update never changes the firmware the device is running — fix the cause and press the button again. |
 | Curtain closes a little shorter every cycle | First check **Driver Temperature** and **Driver Shutdowns** under Diagnostics. If Driver Temperature ever shows Hot or Overheated, or Driver Shutdowns is above 0, the motor driver is cutting out on long runs: **lower** the Motor Current (IRUN) and keep Speed at Medium. Otherwise the rope may be slipping. In either case, Close Overtravel (Section 10) makes up the difference on every close. |
 | Forgot the web page login | Use the security reset: hold Button 3 for 15–30 seconds (Section 9). |
@@ -399,6 +400,8 @@ Every other reading and setting on the web page has its own topic under the same
 | SG_RESULT / TSTEP | Live readings used when tuning homing. |
 | Driver Temperature | Motor driver health: OK, Hot, Overheated, or “Overheated earlier – re-home” (Diagnostics). |
 | Driver Shutdowns | How many times the motor driver has shut off since the last restart (Diagnostics). Each one loses position. |
+| Position Status | OK, or “Position uncertain - re-home” if the device restarted while the curtain was moving (Diagnostics). Clears when home is set. |
+| Reset Reason | Why the device last restarted: power on, restart or update, crash, watchdog, or a power supply dip (Diagnostics). |
 | Firmware Update | “Updating… the unit will restart when done” after you press “Update Firmware (GitHub)”, or why the update failed (Diagnostics). |
 | Web Login Username / Password | Optional web page login (Security). Applies after Restart. |
 | Web Login | Off, On, or whether a change applies after the next restart (Security). |
