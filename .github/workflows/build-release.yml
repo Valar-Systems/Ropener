@@ -29,12 +29,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      # Pinned so a release is built with the version it was tested with. 2026.12
-      # moves to ESP-IDF 6.1 and stores small settings in a new format that older
-      # firmware can't read: going back to an earlier release would lose them.
+      # Pinned so a release is built with the version it was tested with.
+      # Not older: up to 2026.10 the ESP32-C3/C6 crash report can itself crash at
+      # every boot, so one crash leaves the unit restarting until it is unplugged.
+      # Not newer: 2026.12 moves to ESP-IDF 6.1 and stores small settings in a new
+      # format that older firmware can't read, so going back would lose them.
       # Test an upgrade (and going back) on real units before changing this.
       - name: Install ESPHome
-        run: pip install esphome==2026.10.2
+        run: pip install esphome==2026.11.3
 
       # On a tag build, stamp the release version (strip a leading "v") so the
       # on-device "Firmware Version" matches the release the unit is running.
