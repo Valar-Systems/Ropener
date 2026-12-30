@@ -251,7 +251,15 @@ script:
           if (id(global_moving)) return;
           id(global_moving) = true;
           global_moving->update();
-          global_preferences->sync();
+          if (!global_preferences->sync()) {
+            // sync() drops what it failed to write; stage it again so the
+            // periodic flush retries it.
+            ESP_LOGW("ropener", "Couldn't save the moving flag, will retry");
+            id(global_moving) = false;
+            global_moving->update();
+            id(global_moving) = true;
+            global_moving->update();
+          }
 
   # Run wherever a move ends or home is set: put the final position in flash now.
   # Left to ESPHome's periodic flush (every 60 s), a crash or power cut soon after
@@ -266,10 +274,20 @@ script:
     then:
       - lambda: |-
           id(driver)->stop();
-          id(global_current_position) = id(driver)->current_position;
+          const int pos = id(driver)->current_position;
+          id(global_current_position) = pos;
           global_current_position->update();
           if (!global_preferences->sync()) {
-            ESP_LOGW("ropener", "Couldn't save the curtain position");
+            // Dropped, as in motion_begin: stage it again for the periodic flush.
+            // Flash still holds the old position, so set the flag as well (it may
+            // be clear, when home is set while idle); the next save clears it.
+            ESP_LOGW("ropener", "Couldn't save the curtain position, will retry");
+            id(global_current_position) = ~pos;
+            global_current_position->update();
+            id(global_current_position) = pos;
+            global_current_position->update();
+            id(global_moving) = true;
+            global_moving->update();
             return;
           }
           if (!id(global_moving) || id(global_position_uncertain)) return;
@@ -570,6 +588,9 @@ script:
           condition:
             lambda: 'return id(b1_down) && id(b2_down);'
           then:
+            # Always on purpose, even if a schedule or Home Assistant started a
+            # close during the hold (see the state check in set_home_zero).
+            - globals.set: { id: global_position_uncertain, value: "false" }
             - script.execute: set_home_zero
             - globals.set: { id: b1_consumed, value: "true" }
             - globals.set: { id: b2_consumed, value: "true" }
