@@ -52,6 +52,13 @@ substitutions:
 api:
   reboot_timeout: 0s
 
+# Same for Wi-Fi: from ESPHome 2026.11 the default restarts a unit with a fallback
+# hotspot after 15 min without Wi-Fi (before, having the hotspot turned that off).
+# A router outage would then restart the curtain every 15 min, mid-travel if it
+# happened to be moving. The buttons and schedules must keep working without it.
+wifi:
+  reboot_timeout: 0s
+
 # Optional MQTT, for home automation without Home Assistant. Compiled in but
 # OFF: the broker is a placeholder, and the real address / port / credentials
 # are typed on the config page (MQTT group) and applied at runtime by
