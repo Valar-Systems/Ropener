@@ -114,6 +114,18 @@ esphome:
         # on_turn_on fire during restore and are ignored until mqtt_boot_done).
         - globals.set: { id: mqtt_boot_done, value: 'true' }
         - script.execute: mqtt_apply
+  # Every reply from the motor driver is read right after it is asked for, so bytes
+  # still waiting here are left over from a reply that was given up on: the read
+  # times out after 100 ms, which happens when something else (Wi-Fi) holds the
+  # firmware up that long. Unless they are cleared, each later reply is read out of
+  # step and rejected, and the driver looks dead until a restart.
+  on_loop:
+    - lambda: |-
+        auto *line = id(driver)->get_parent();
+        uint8_t b;
+        int n = 0;
+        while (line->available() > 0 && line->read_byte(&b)) n++;
+        if (n > 0) ESP_LOGW("ropener", "Cleared %d leftover bytes from the motor driver's line", n);
 
 # --- Product state (tuning/direction globals come from core; sun globals from
 #     the scheduling mixin) -----------------------------------------------------
